@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "313891376090",
+    "project_id": "our-home-21dbf",
+    "storage_bucket": "our-home-21dbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313891376090:android:0b28e5d5e65f3d1ad48ee3",
+        "android_client_info": {
+          "package_name": "com.xpritamjoarder.home"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAbVS4_qdkqKKopJaFmffpzXYHFbYszA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

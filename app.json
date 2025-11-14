@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "room",
-    "slug": "room",
+    "name": "Home",
+    "slug": "home",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/icon.jpg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -17,13 +17,31 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/icon.jpg",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.xpritamjoarder.home",
+      
+      "googleServicesFile": "./google-services.json" 
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3119e938-f52e-45dc-928a-d0bee004723b"
+      }
+    },
+    
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.jpg", 
+          "color": "#ffffff"
+        }
+      ]
+    ]
   }
 }
